@@ -1,0 +1,31 @@
+* Behavioral SPICE Model for Hi-Link HLK-2M12 (2W, 100-240VAC to 12VDC)
+* Pins: AC_L (Line), AC_N (Neutral), VOUT (+12V), GND (Isolated 0V)
+.SUBCKT HLK_2M12 AC_L AC_N VOUT GND
+
+* 1. Input Stage: EMI capacitance & bridge rectifier to internal bulk DC bus
+CIN AC_L AC_N 47n
+D1 AC_L BUS_P DMOD
+D2 AC_N BUS_P DMOD
+D3 BUS_N AC_L DMOD
+D4 BUS_N AC_N DMOD
+CBULK BUS_P BUS_N 4.7u Rser=2
+
+* 2. Isolation Barrier (3kV DC isolation leakage & Y-cap coupling)
+RISO BUS_N GND 1G
+CY BUS_N GND 100p
+
+* 3. Input Power Draw (Models ~70% efficiency + 0.1W no-load quiescent loss)
+* Pulls current from rectified AC proportional to secondary output power
+BI_IN BUS_P BUS_N I = ( (V(VOUT,GND)*I(VSENSE)/0.70) + 0.1 ) / max(V(BUS_P,BUS_N), 50)
+
+* 4. Regulated 12V Output + 70mVp-p Switching Ripple + 170mA Current Limit
+* Turns on when rectified DC bus > 75V (~55VAC)
+B_REG INT_V GND V = if(V(BUS_P,BUS_N) > 75, 12.0 + 0.035*sin(2*pi*65k*time), 0)
+R_OUT INT_V INT_LIM 0.5
+I_LIM INT_LIM GND TBL(V(INT_LIM,GND) 0 0 11.9 0 12.0 0.17 12.1 0.17)
+VSENSE INT_LIM VOUT 0
+COUT VOUT GND 100u Rser=0.1
+
+.MODEL DMOD D(Is=1e-9 Rs=0.5 BV=600)
+.ENDS HLK_2M12
+

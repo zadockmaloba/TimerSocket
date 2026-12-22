@@ -1,0 +1,180 @@
+(footprint "mors_3p"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Terminal block 3 pins")
+	(tags "DEV")
+	(property "Reference" "JP***"
+		(at 0 -5.842 0)
+		(layer "F.SilkS")
+		(uuid "113d30d3-dd17-4259-8eff-c67150528d68")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Value" "MORS_3P"
+		(at 0 5.842 0)
+		(layer "F.SilkS")
+		(uuid "61dd0fb6-2a5d-4077-ab7c-33ea6c22ce5c")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2067cb2-d0a1-4e43-8e87-986a40493617")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0189dfd0-26bb-4bea-badd-49db7e0ee770")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.62 -4.572)
+		(end -7.62 -3.81)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbaba80e-4b85-4020-b73e-d12d5737b50b")
+	)
+	(fp_line
+		(start -7.62 -4.572)
+		(end 7.62 -4.572)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee3ef350-97f6-4c03-bb8e-56f5cfc2b8aa")
+	)
+	(fp_line
+		(start -7.62 3.556)
+		(end 7.62 3.556)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bd53a65d-45f4-447b-8f80-00dc4cde3194")
+	)
+	(fp_line
+		(start -7.62 3.81)
+		(end -7.62 -3.81)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a959654-e1ac-4c71-8eda-81aa29a10a95")
+	)
+	(fp_line
+		(start -7.62 4.572)
+		(end -7.62 3.556)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "864600fd-912d-4a8c-b684-c1125225408c")
+	)
+	(fp_line
+		(start 7.62 -4.572)
+		(end 7.62 -3.81)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eab28809-2acd-4892-87d7-fd3ce8d4e8cc")
+	)
+	(fp_line
+		(start 7.62 3.556)
+		(end 7.62 4.572)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23e74578-4f6d-4f2b-8840-6086524550e3")
+	)
+	(fp_line
+		(start 7.62 3.81)
+		(end 7.62 -3.81)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f0af910-32b5-40e0-9626-ee82cbd166eb")
+	)
+	(fp_line
+		(start 7.62 4.572)
+		(end -7.62 4.572)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc476692-9b7a-4240-ac25-3df4d60bd95c")
+	)
+	(pad "1" thru_hole rect
+		(at -5.08 0)
+		(size 2.99974 2.99974)
+		(drill 1.24968)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "8bd8be62-e56f-4afc-b334-a42c410e5535")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 2.99974 2.99974)
+		(drill 1.24968)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "100c0a6f-0027-4055-af2d-de57a37fc9e2")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 0)
+		(size 2.99974 2.99974)
+		(drill 1.24968)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "88c988d1-9c44-4224-822a-e1a5c2f7028a")
+	)
+	(embedded_fonts no)
+	(model "${KISYS3DMOD}/walter/conn_screw.3dshapes/mors_3p.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

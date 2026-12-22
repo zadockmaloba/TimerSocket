@@ -1,0 +1,23 @@
+# KiCAD Generated files
+
+fp-info-cache
+gerbers/
+manufacturing/
+.history/
+*-backups/
+*-bak
+*.bak
+bom
+~*.lck
+*.dsn
+fabrication-toolkit-options.json
+*.kicad_prl
+
+# General
+.DS_Store
+.localized
+__MACOSX/
+.AppleDouble
+.LSOverride
+Icon[
+]
