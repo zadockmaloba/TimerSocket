@@ -526,7 +526,7 @@
       "netlist": "",
       "plot": "custom_footprints.pretty/",
       "specctra_dsn": "",
-      "step": "TimerSocket_Input.step",
+      "step": "board_renders/TimerSocket_Input.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
