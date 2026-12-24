@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "4163cf9b-96e4-48ee-9912-f1fc0f69bf4d")
 	(paper "A4")
+	(title_block
+		(title "TimerSocket - Power Board")
+		(date "2026-12-23")
+		(rev "1")
+		(company "Zadock Maloba")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x03"
 			(pin_names
@@ -3835,6 +3841,16 @@
 		)
 		(uuid "9d2f1de3-b804-4454-a987-544939592fb6")
 	)
+	(label "AC_L_Filtered"
+		(at 146.05 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af7da5ff-96af-4b0e-80d7-0d6428aef289")
+	)
 	(label "RLY"
 		(at 46.99 99.06 0)
 		(effects
@@ -3854,6 +3870,16 @@
 			(justify right bottom)
 		)
 		(uuid "ccfeef1b-76d7-4891-99fb-ab3aaefb9956")
+	)
+	(label "AC_N_Filtered"
+		(at 147.32 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5cc5b6b-df1c-42e2-a015-8cd4aaf3f2aa")
 	)
 	(label "AC_L"
 		(at 68.58 82.55 180)
@@ -3899,7 +3925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_THT_AKL:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal"
 			(at 167.132 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -4236,7 +4262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Connector:ScrewTerminal_1x03_P5.0mm"
+		(property "Footprint" "custom_footprints:mors_3p"
 			(at 88.9 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4321,7 +4347,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Capacitor_THT_AKL:C_Radial_D5.0mm_H11.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm_P7.50mm"
 			(at 213.0552 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4559,7 +4585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Connector:ScrewTerminal_1x03_P5.0mm"
+		(property "Footprint" "custom_footprints:mors_3p"
 			(at 71.12 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4642,7 +4668,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "custom_footprints:NTC_5D-11_Disc_D13.0mm_W5.5mm_P7.50mm"
 			(at 123.19 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4884,7 +4910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_THT_AKL:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal"
 			(at 167.132 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -5198,7 +5224,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Connector:ScrewTerminal_1x03_P5.0mm"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 41.91 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5498,7 +5524,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Capacitor_THT_AKL:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+		(property "Footprint" "Capacitor_THT:C_Rect_L24.0mm_W10.9mm_P22.50mm_MKT"
 			(at 158.4452 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5834,7 +5860,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_THT_AKL:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 88.392 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -5914,7 +5940,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_THT_AKL:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 76.2 159.258 90)
 			(hide yes)
 			(show_name no)
